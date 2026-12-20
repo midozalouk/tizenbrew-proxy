@@ -1,0 +1,454 @@
+
+
+
+
+NARRATIVE REVIEW
+Operative Reconstruction of Delayed and Neglected Acetabular Fractures: A Narrative Review of Clinical Outcomes, Surgical Approaches, and Prognostic Factors
+
+Running Title: Delayed and Neglected Acetabular Fracture Reconstruction
+Article Type: Narrative Review (Descriptive Evidence Synthesis)
+Citation Style: APA 7th Edition (Author–Year; for verification prior to journal formatting)
+Literature Window: January 1970 – May 2025
+Version: v11 — Source-PDF-Verified Clean Edition (December 2026)
+[Author names, institutional affiliations, and corresponding author details to be inserted prior to submission.]
+ 
+Structured Abstract
+Background: Displaced acetabular fractures are ideally treated with open reduction and internal fixation (ORIF) within the first few days after resuscitation (Dailey et al., 2016; Matta, 1996). When definitive reconstruction is delayed beyond 3 weeks (21 days), rapid callus formation, soft-tissue contracture, and articular cartilage degeneration substantially increase surgical complexity and jeopardize joint survivorship (Letournel, 1979; Johnson et al., 1994). Because published studies remain small, heterogeneous, and largely retrospective, formal meta-analysis is inappropriate. This narrative review synthesizes clinical outcomes, surgical approaches, complications, and prognostic factors following operative reconstruction of delayed and neglected acetabular fractures.
+Methods: A narrative search of PubMed/MEDLINE and Google Scholar (January 1970 to May 2025) identified English-language studies examining delayed or neglected acetabular fracture reconstruction. Case reports and letters to the editor were excluded. Where delayed-subgroup data (>21 days or >3 weeks) were reported separately, those data were extracted preferentially; overall cohort values are explicitly labeled where subgroup data were unavailable. Because of clinical and methodological heterogeneity, descriptive statistics only were performed, with study-level medians and interquartile ranges (IQRs) calculated only for comparable constructs and denominators (≥3 cohorts). Internal discrepancies within original publications were documented transparently rather than silently resolved.
+Results: From 297 potentially relevant citations, eight clinical cohorts (published 1979–2024) were included in the quantitative descriptive tables (Letournel, 1979; Johnson et al., 1994; Zhu et al., 2013; Gupta et al., 2015; Gao et al., 2015; Petrov et al., 2020; Ankin et al., 2022; Dissaneewate et al., 2024); one additional narrative review and technical series describing the extended iliofemoral approach (EIFA) was synthesized qualitatively in the Discussion (Das et al., 2020). Across cohorts with complete 10-subtype Judet–Letournel reporting (n = 350 fractures in four cohorts), associated patterns predominated (63.7%), led by both-column (24.9%) and transverse plus posterior wall fractures (22.6%). Among five delayed-only cohorts reporting mean injury-to-surgery intervals, the median delay was 44.0 days (IQR 43.0–46.0; range 21–399 days). Across five cohorts using validated categorical functional outcome scales (including delayed subgroups of Gupta et al., 2015 and Dissaneewate et al., 2024), the median rate of excellent or good outcomes was 65.4% (IQR 64.0–71.4%). Postoperative Matta radiographic anatomical reduction had a median of 52.2% (IQR 52.2–63.0%; three cohorts), whereas postoperative CT-based evaluation beyond 21 days demonstrated acceptable reduction (≤3 mm) in only 35.5% (Dissaneewate et al., 2024). Reported complication medians were 6.8% (IQR 6.6–9.6%) for iatrogenic sciatic nerve palsy (five cohorts; 9.6% across three delayed-only cohorts), 2.9% (IQR 2.6–3.9%) for local infection (five cohorts), 27.5% (IQR 25.9–36.7%) for heterotopic ossification of any Brooker grade (three cohorts), and 14.8% (IQR 9.2–23.9%) for femoral head avascular necrosis (six cohorts; ranging from 4.9% to 91.3%). Conversion to total hip arthroplasty varied widely from 2.9% to 82.6%.
+Conclusions: Joint-preserving delayed reconstruction remains technically demanding yet clinically viable in appropriately selected patients, with approximately two-thirds achieving satisfactory functional outcomes in mid-to-long-term follow-up. However, increasing delay—particularly beyond 6 weeks—and persistent femoral head dislocation adversely affect reduction accuracy, osteonecrosis risk, and joint survival. Prompt reduction of dislocations, early referral to specialist pelvic reconstruction centers, and meticulous preoperative planning remain essential.
+Keywords: Acetabular fracture; Delayed fixation; Neglected acetabular fracture; Open reduction and internal fixation; Extended iliofemoral approach; Narrative review.
+ 
+1. Introduction
+Treatment of displaced acetabular fractures has evolved substantially owing to advances in fracture reduction techniques, surgical exposures, preoperative three-dimensional computed tomography (CT) planning, and dedicated pelvic implants (Gao et al., 2015; Matta, 1996). Across contemporary and historical series, anatomical articular reduction remains the strongest modifiable determinant of long-term functional outcome and native hip survivorship (Giannoudis et al., 2005; Matta, 1996). Delays to definitive surgery can compromise the ability to achieve anatomical reduction and negatively influence clinical outcomes (Johnson et al., 1994; Zhu et al., 2013). Consequently, fracture reconstruction should be performed as soon as physiological resuscitation endpoints are met, ideally within 3–5 days of injury (Dailey et al., 2016).
+Despite this objective, delayed fixation remains common in clinical practice. Severe concomitant injuries in polytrauma patients frequently necessitate prolonged intensive care stabilization before major pelvic surgery can be undertaken safely (Gao et al., 2015; Zhu et al., 2013). Systemic barriers—including late inter-hospital transfer to designated pelvic and acetabular reconstruction units, limited operating-room or ICU capacity, and delayed presentation among patients living in remote regions—also contribute substantially to prolonged surgical delays (Dissaneewate et al., 2024; Gupta et al., 2015). By historical convention established by Letournel (1979), acetabular fractures reconstructed more than 3 weeks (21 days) after injury are classified as delayed or neglected fractures, a threshold beyond which soft-tissue contracture, maturing fibrous scar, and early osseous callus distinctly alter operative difficulty and outcomes (Johnson et al., 1994; Letournel, 1979).
+Because the published literature consists primarily of small, heterogeneous retrospective series using variable definitions of delay, mixed surgical cohorts, and non-uniform outcome instruments, statistical pooling via formal meta-analysis is methodologically inappropriate. The purpose of this narrative review is therefore to critically synthesize available clinical evidence regarding demographics, injury mechanisms, reasons for delay, fracture patterns, operative timing, surgical approaches, complications, reduction quality, and functional outcomes following delayed and neglected acetabular fracture reconstruction.
+2. Materials and Methods
+A narrative literature search of PubMed/MEDLINE and Google Scholar was conducted covering January 1970 to May 2025 using the search terms “neglected OR delayed” AND “acetabulum fracture OR injuries” to identify clinical literature on the operative management of delayed and neglected acetabular fractures. Titles and abstracts were reviewed for relevance, and reference lists of retrieved articles were screened to identify additional relevant publications. Abstracts published in indexed journals as orthopaedic proceedings were considered. Case reports, letters to the editor, and non-English articles were excluded. Data extracted from each included clinical study encompassed patient demographics, mechanism of injury, reason for delay, Judet–Letournel or AO fracture classification, surgical approach, time from injury to surgery, operative time, blood loss, quality of reduction, complications, length of follow-up, and functional outcomes (Table 1).
+Where delayed-subgroup data (>21 days or >3 weeks post-injury) were reported separately—such as Groups A and C in Gupta et al. (2015) and the >21-day stratum in Dissaneewate et al. (2024)—those delayed-specific data were extracted preferentially. Where outcomes were reported only for an entire cohort (e.g., mixed-timing data in Petrov et al., 2020, or overall complication/approach totals in Gupta et al., 2015 and Dissaneewate et al., 2024), the exact population used and its denominator are explicitly stated in every table and footnote. Narrative reviews lacking extractable cohort-level outcome tables were excluded from quantitative Results tables and integrated qualitatively into the Discussion (Das et al., 2020). When internal discrepancies existed within an original source paper (e.g., differing abstract versus Results counts), the Results-section value was tabulated and the exact discrepancy was documented transparently in a footnote.
+Statistical Analysis
+Given substantial clinical and methodological heterogeneity across studies—including differing delay definitions, outcome scales, imaging modalities, and follow-up durations—only descriptive statistics were performed. No formal hypothesis testing, risk-of-bias scoring, or meta-analytic pooling was conducted. Study-level medians with interquartile ranges (IQRs; 25th–75th percentiles via linear interpolation) were computed solely where at least three studies reported comparable constructs and denominators; otherwise, results are presented study-by-study without cross-study aggregation.
+Table 1. Factors Analyzed in This Narrative Review
+Domain	Extracted Variables
+Demography	Age, gender, mechanism of injury, reason for delay
+Fracture classification	Judet–Letournel classification (or AO classification where reported)
+Surgery	Surgical approach, time to surgery, operative time, blood loss, quality of reduction
+Complications	Nerve palsy, venous thromboembolism (VTE), local infection, heterotopic ossification (HO), post-traumatic osteoarthritis (OA), avascular necrosis (AVN), additional surgery / conversion to THA
+Reduction outcome	Matta radiographic criteria, modified CT-based Matta criteria, residual displacement
+Functional outcome	Modified Merle d’Aubigné and Postel score, Harris Hip Score (HHS), EQ-5D-5L, study-specific scales
+Note. Variables were extracted only when explicitly reported in the original published source articles.
+3. Results
+3.1 Study Selection and Cohort Overview
+The narrative literature search identified 297 potentially relevant publications. Following screening of titles, abstracts, and full texts, 12 articles underwent detailed eligibility review. Four were excluded from the quantitative Results tables: one article could not be retrieved in full text (Caban et al., 2011), one was a narrative review focused primarily on total hip arthroplasty rather than joint-preserving fixation (Veerappa et al., 2015), one managed delayed acetabular fractures via periacetabular osteotomy through a lateral-rectus approach rather than fracture reduction and internal fixation (Xiang et al., 2022), and one was a narrative review and technical report on the extended iliofemoral approach (EIFA) lacking extractable cohort-level outcome data (Das et al., 2020), which is instead integrated prominently in the Discussion. Eight clinical cohorts published between 1979 and 2024 were therefore included in the quantitative descriptive tables (Ankin et al., 2022; Dissaneewate et al., 2024; Gao et al., 2015; Gupta et al., 2015; Johnson et al., 1994; Letournel, 1979; Petrov et al., 2020; Zhu et al., 2013).
+All eight cohorts were retrospective or observational clinical series (with Dissaneewate et al., 2024 comparing three timing strata: 1–14, 15–21, and >21 days). Sample sizes ranged from 23 patients (Ankin et al., 2022) to 206 treated / 187 evaluated patients (Johnson et al., 1994); Letournel (1979) reported subgroup-level counts without stating a single overall cohort denominator. Two cohorts included patients operated on exactly day 21 (range 21–120 days; Ankin et al., 2022; Johnson et al., 1994), and Petrov et al. (2020) included patients operated from day 1 to 8 months post-injury (mean 49 ± 12.2 days) without separating delayed-only patients. Follow-up duration ranged from approximately 3.9 years (Dissaneewate et al., 2024) to up to 30 years (Johnson et al., 1994).
+3.2 Patient Demographics
+Across the six cohorts reporting sex and age distributions, patients undergoing reconstruction were predominantly young-to-middle-aged men (male proportion 68.9%–87.3%; mean age 35.3–43.0 years overall, 36.6 years in Gupta et al. Group A, and 49.4 years in Group C; Table 2). Zhu et al. (2013) reported demographics for all 68 evaluated patients (70 hips), all of whom underwent surgery >21 days after injury. Gupta et al. (2015) reported sex and age range only for the overall 52-patient cohort (which included acute osteoporotic/comminuted Group B patients), while providing mean ages separately for neglected Group A (n = 24; 36.6 years) and combined neglected plus osteoporotic/comminuted Group C (n = 11; 49.4 years). Petrov et al. (2020) reported demographics for the entire mixed-timing cohort (n = 79). Neither Letournel (1979) nor Johnson et al. (1994) reported cohort-level age or sex distributions. Because of inconsistent subgroup availability, pooled demographic estimates were not calculated.
+Table 2. Demographic Characteristics of Included Clinical Cohorts (Chronological Order)
+Study (Year)	Delayed Subgroup
+Available?	Population Used	N (Patients / Hips)	Mean Age
+(years)	Male
+n (%)	Female
+n (%)	Age Range
+(years)
+Letournel (1979)	Yes (>3 wk)	Delayed cohort (subgroups only)	NR (no total N)*	NR	NR	NR	NR
+Johnson et al. (1994)	Yes (21–120 d)†	Delayed cohort	206 treated (207 fx) /
+187 eval (188 fx)	NR	NR	NR	NR
+Zhu et al. (2013)	Yes (>21 d; all)	Delayed cohort (103 treated)	68 eval (70 hips)	39.5	57 (83.8%)	11 (16.2%)	17–64
+Gupta et al. (2015)	Partial (Grp A, C)‡	Overall cohort (sex/range);
+Grp A & C (mean age)	52 overall (Grp A: 24;
+Grp C: 11; total negl.: 35)	43.0 overall
+(A: 36.6; C: 49.4)	43 (82.7%)
+overall	9 (17.3%)
+overall	20–72
+overall
+Gao et al. (2015)	Yes (>21 d; all)	Delayed cohort	61	38.0	42 (68.9%)	19 (31.1%)	17–65
+Petrov et al. (2020)	No (mixed timing)	Overall cohort (day 1–8 mo)	79	38.4 ± 1.6	69 (87.3%)	10 (12.7%)	16–67
+Ankin et al. (2022)	Yes (21–120 d)†	Delayed posterior cohort	23	38 ± 5	19 (82.6%)	4 (17.4%)	26–62
+Dissaneewate et al. (2024)	Yes (>21 d stratum)	Delayed subgroup (>21 d)	31 treated
+(25 ≥1 y follow-up)	35.3 ± 14.6	24 (77.4%)	7 (22.6%)	NR
+Note. fx = fractures; eval = evaluated; Grp = group; negl. = neglected; NR = not reported. *Letournel (1979) described individual fracture subgroups without stating an overall cohort total N. †Reported surgical interval of 21–120 days includes the 21-day boundary; strict >21-day data could not be separated. ‡Gupta et al. (2015) divided 52 followed-up patients into Group A (neglected >3 weeks, n = 24), Group B (acute osteoporotic/comminuted, n = 13), Group C (neglected plus osteoporosis/comminution, n = 11), and Group D (poor local skin condition, n = 8; 4 overlapping with other groups); sex and age range were reported only for the overall cohort (N = 52).
+3.3 Mechanism of Injury
+Mechanism of injury was reported in five of the eight clinical cohorts (Ankin et al., 2022; Dissaneewate et al., 2024; Gao et al., 2015; Petrov et al., 2020; Zhu et al., 2013) and was not reported in three studies (Gupta et al., 2015; Johnson et al., 1994; Letournel, 1979). High-energy road traffic accidents (combining motor vehicle, motorcycle, car, and pedestrian collisions) were consistently the predominant mechanism across all reporting cohorts (median 83.5%, IQR 80.6–85.2%; across the four delayed-only cohorts, median 82.9%, IQR 80.0–85.6%; Table 3). Falls from height represented the second most common cause (median 14.0%, IQR 9.8–19.4%). Zhu et al. (2013) also reported six “pound injuries” (8.8%; retained verbatim from source text) and one crush injury (1.5%); Gao et al. (2015) reported three crush injuries (4.9%); and Petrov et al. (2020) attributed 2.5% of cases to other mechanisms.
+Table 3. Mechanism of Injury Across Clinical Cohorts (Chronological Order)
+Study (Year)	Population Used (N)	Road Traffic Accident
+(MVA / RTA) n (%)	Fall From Height
+(FFH) n (%)	Crush / Other
+n (%)
+Zhu et al. (2013)	Delayed cohort (68)	59 (86.8%)	2 (2.9%)	1 crush (1.5%);
+6 “pound injuries” (8.8%)*
+Gao et al. (2015)	Delayed cohort (61)	52 (85.2%)	6 (9.8%)	3 crush (4.9%)
+Petrov et al. (2020)	Overall cohort (79)†	83.5% (count NR)	14.0% (count NR)	2.5% other (count NR)
+Ankin et al. (2022)	Delayed cohort (23)	18 (78.3%)	5 (21.7%)‡	0 (0.0%)
+Dissaneewate et al. (2024)	Delayed subgroup >21 d (31)	25 (80.6%)§	6 (19.4%)	0 (0.0%)
+Across-study median (IQR)	All 5 reporting cohorts	83.5% (80.6–85.2%)	14.0% (9.8–19.4%)	Reported by study
+Note. Mechanisms were not reported in Letournel (1979), Johnson et al. (1994), or Gupta et al. (2015). MVA = motor vehicle accident; RTA = road traffic accident; NR = not reported. *Literally reported as “pound injuries” in Zhu et al. (2013, p. 2700), likely reflecting blunt impact trauma. †Mixed-timing cohort (day 1 to 8 months); median RTA across the 4 strictly delayed cohorts was 82.9% (IQR 80.0–85.6%). ‡Reported as “catatrauma” (fall from height) in Ankin et al. (2022, p. 2210). §Dissaneewate et al. (2024, Table 1) disaggregated >21-day road traffic accidents into 14 motorcycle (45.2%), 7 car (22.6%), and 4 pedestrian accidents (12.9%).
+3.4 Reasons for Delay in Surgical Management
+Only three cohorts provided explicit quantitative data on factors associated with delayed presentation or surgery (Table 4). Because the denominators, definitions, and reporting structures differed substantially—and because the remaining five cohorts did not report cohort-level counts—no cross-study median or IQR was calculated.
+Table 4. Verified Reasons for Surgical Delay and Concomitant Injuries (Chronological Order)
+Study (Year)	Population / Denominator	Verified Reasons for Delay / Concomitant Injury Counts Reported in Source Paper
+Zhu et al. (2013)	103 admitted / 68 evaluated
+(all delayed >21 d)	Among 103 total patients admitted: 54 (52.4%) had delayed fractures upon admission; 49 (47.6%) had severe associated injuries.
+Among 68 evaluated patients: 31 (45.6%) were admitted >21 days post-injury (37 admitted <21 d); 35 (51.5%) had associated injuries (e.g., 18 lower-limb, 9 upper-limb, 9 chest, 8 contralateral pelvic, 4 brain, 4 intestinal perforation, 2 burns, 2 lumbar, 1 liver, 1 spleen). Categories may overlap.
+Gao et al. (2015)	Delayed cohort (N = 61;
+mutually exclusive counts)	Life-threatening concomitant injuries: 27 (44.3%); delayed transfer from local centers: 15 (24.6%); concomitant blunt liver/kidney/lung trauma treated conservatively: 9 (14.8%); open wounds adjacent to acetabulum: 8 (13.1%); missed diagnosis: 2 (3.3%). Total = 61 (100%).
+Dissaneewate et al. (2024)	Delayed subgroup >21 d
+(N = 31)	Inter-hospital referral: 29 (93.5%). Individual associated injuries reported separately (no single combined polytrauma count): abdominal 12 (38.7%), pelvic 11 (35.5%), upper extremity 8 (25.8%), lower extremity 8 (25.8%), chest 7 (22.6%), head 4 (12.9%), hip dislocation 4 (12.9%). Systemic barriers (ICU/OR capacity, referral logistics) discussed qualitatively in Introduction.
+Note. No cross-study medians were calculated because only Gao et al. (2015) reported a mutually exclusive breakdown of delay reasons. Gupta et al. (2015), Petrov et al. (2020), Ankin et al. (2022), Johnson et al. (1994), and Letournel (1979) did not provide extractable cohort-level counts for reasons for delay and are summarized qualitatively in the text below.
+Among the remaining five cohorts, Gupta et al. (2015) did not quantify individual causes of delay for its neglected subgroups (Group A, n = 24; Group C, n = 11), but noted that in its poor-skin-condition subgroup (Group D, n = 8 across the 52-patient cohort: 4 Morel-Lavallée lesions, 2 suprapubic catheters, 1 open perineal wound, and 1 bedsore), operative fixation was deferred until soft tissues healed. Ankin et al. (2022) discussed prolonged skeletal traction, delayed transfer from secondary hospitals, life-threatening polytrauma stabilization, and misinterpretation of initial imaging (omission of Judet views or CT) qualitatively as causes of delay. Petrov et al. (2020) similarly noted untimely diagnosis, severe patient condition treated with traction or casts, and delayed reduction of femoral head dislocation without providing subgroup counts. Letournel (1979) and Johnson et al. (1994) acknowledged medical complications and delayed referral qualitatively without quantitative counts.
+ 
+3.5 Fracture Classification (Judet–Letournel and AO Systems)
+Four clinical cohorts provided complete 10-subtype Judet–Letournel fracture breakdowns totaling 350 fractures (Dissaneewate et al., 2024; Gao et al., 2015; Johnson et al., 1994; Zhu et al., 2013; Table 5). Across these four cohorts, associated fracture patterns predominated (223/350, 63.7%), led by both-column fractures (87/350, 24.9%), transverse plus posterior wall fractures (79/350, 22.6%), and T-shaped fractures (36/350, 10.3%). Elementary patterns accounted for 127/350 fractures (36.3%), with posterior wall fractures representing the most frequent elementary type (71/350, 20.3%). Together, posterior wall, transverse plus posterior wall, and both-column fractures comprised 237 of 350 fractures (67.7%).
+Table 5. Distribution of Fracture Patterns According to the Judet–Letournel Classification (Four Cohorts With Complete 10-Subtype Reporting; Chronological Order)
+Study (Year)
+[Denominator]	Elem.
+Total
+n (%)	PW
+n (%)	PC
+n (%)	AW
+n (%)	AC
+n (%)	TV
+n (%)	Assoc.
+Total
+n (%)	TV+PW
+n (%)	TS
+n (%)	PC+PW
+n (%)	AC+PHT
+n (%)	BC
+n (%)
+Johnson et al. (1994)
+[188 fx in 187 eval pts]*	66 (35.1)	35 (18.6)	9 (4.8)	5 (2.7)	4 (2.1)	13 (6.9)	122 (64.9)	49 (26.1)	23 (12.2)*	8 (4.3)	8 (4.3)	34 (18.1)
+Zhu et al. (2013)
+[70 hips in 68 pts]	37 (52.9)	25 (35.7)	1 (1.4)	0 (0.0)	2 (2.9)	9 (12.9)	33 (47.1)	20 (28.6)	4 (5.7)	2 (2.9)	0 (0.0)	7 (10.0)
+Gao et al. (2015)
+[61 fx]	16 (26.2)	7 (11.5)	2 (3.3)	1 (1.6)	0 (0.0)	6 (9.8)	45 (73.8)	7 (11.5)	4 (6.6)	3 (4.9)	0 (0.0)	31 (50.8)
+Dissaneewate et al. (2024)
+[>21 d subgroup; 31 fx]	8 (25.8)	4 (12.9)	0 (0.0)	0 (0.0)	2 (6.5)	2 (6.5)	23 (74.2)	3 (9.7)	5 (16.1)	0 (0.0)	0 (0.0)	15 (48.4)
+Total (4 complete cohorts;
+N = 350 fractures)	127 (36.3)	71 (20.3)	12 (3.4)	6 (1.7)	8 (2.3)	30 (8.6)	223 (63.7)	79 (22.6)	36 (10.3)	13 (3.7)	8 (2.3)	87 (24.9)
+Note. Elem. = elementary; Assoc. = associated; PW = posterior wall; PC = posterior column; AW = anterior wall; AC = anterior column; TV = transverse; TV+PW = transverse plus posterior wall; TS = T-shaped; PC+PW = posterior column plus posterior wall; AC+PHT = anterior column plus posterior hemitransverse; BC = both-column; fx = fractures; eval = evaluated; pts = patients. *Internal source discrepancy in Johnson et al. (1994): Abstract (p. 20) lists 21 T-shaped fractures (sum = 186), whereas Materials and Methods (p. 24) and Table 1 (p. 25) both list 23 T-shaped fractures (66 elementary + 122 associated = 188 fractures). Results/Table 1 values are shown.
+Remaining four cohorts (not included in Table 5 totals because complete 10-subtype data were not reported): Letournel (1979) described reconstructed fracture subgroups without stating an overall cohort N or anterior-fracture counts; explicitly enumerated cases in that 1979 report totaled 99 reconstructions (36 posterior wall operations, 10 posterior column, 1 transverse nonunion plus 12 malunited transverse fractures, 9 of 12 T-type fractures, 19 transverse plus posterior wall, and 12 both-column fractures). Note that the figure of “162 cases” cited by later authors (e.g., Gao et al., 2015) derives from Letournel’s subsequent 1980 publication, not the 1979 series. Gupta et al. (2015) reported elementary versus associated totals only (no 10-subtype breakdown): in the evaluated delayed subgroups, Group A (n = 21 patients) comprised 9 elementary and 13 associated fractures (22 fractures; one bilateral case) and Group C (n = 10 patients) comprised 3 elementary and 7 associated fractures (combined A+C evaluated: 12 elementary, 20 associated; overall 52-patient cohort: 22 elementary, 31 associated). Petrov et al. (2020) used the AO classification across the overall mixed-timing cohort (n = 79): Type A = 27 (34.2%), Type B = 45 (57.0%), and Type C = 7 (8.8%). Ankin et al. (2022) exclusively studied delayed posterior fractures (n = 23): 15 posterior wall (65.2%), 3 posterior column (13.0%), and 5 posterior column plus posterior wall (21.8%).
+ 
+3.6 Time from Injury to Surgery
+All eight cohorts reported surgical timing, although metrics and population definitions varied (Table 6). Among the five delayed-only cohorts reporting cohort or subgroup mean injury-to-surgery intervals (Ankin et al., 2022; Gao et al., 2015; Gupta et al., 2015 [Group A]; Johnson et al., 1994; Zhu et al., 2013), the study-level median delay was 44.0 days (IQR 43.0–46.0 days; individual ranges extending from 21 to 399 days). When the mixed-timing overall cohort mean of Petrov et al. (2020; 49 ± 12.2 days, range day 1 to 8 months) is also considered, the six-study median was 45.0 days (IQR 43.2–48.2 days). Dissaneewate et al. (2024) reported mean injury-to-admission (16.7 ± 9.9 days) and admission-to-surgery (11.8 ± 6.3 days) intervals separately for its >21-day subgroup rather than a combined mean injury-to-surgery value. Notably, Petrov et al. (2020) demonstrated a steep timing gradient across outcome tiers within its overall cohort: good outcomes averaged 22.7 ± 5.7 days, fair outcomes 37.1 ± 9.3 days, and poor outcomes requiring THR 69.0 ± 11.2 days.
+Table 6. Time from Injury to Surgery Across Included Clinical Cohorts (Chronological Order)
+Study (Year)	Population Used	Time from Injury to Surgery (as Reported in Source Paper)
+Letournel (1979)	Delayed subgroups (>3 wk)	Subgroup-specific delays from 24–26 days up to 27 months (e.g., PC: 26 d–20 mo; TV osteotomy: 26 d–27 mo; PW dislocations: 24–160+ d; TV+PW: up to 9 mo); no cohort mean reported.
+Johnson et al. (1994)	Delayed cohort (n = 207 fx)	Mean 43 days (range 21–120 d); 21–30 d: 70 fx, 31–60 d: 67 fx (73% within 21–60 d), 61–90 d: 45 fx, 91–120 d: 25 fx.
+Zhu et al. (2013)	Delayed cohort (68 pts / 70 hips)	Mean 49 days (range 21–235 d); 21–30 d: 31 cases, 31–60 d: 21 cases, 61–90 d: 8 cases, 91–120 d: 2 cases, >120 d: 6 cases.*
+Gupta et al. (2015)	Delayed subgroup: Group A (n = 24)	Group A (neglected >3 wk): mean 46 ± 20.2 days. Group C (neglected + osteoporosis/comminution, n = 11): delay mean NR separately.
+Gao et al. (2015)	Delayed cohort (n = 61)	Mean 39 days (range 22–399 d); 22–30 d: 17 (27.9%), 31–60 d: 32 (52.4%), 61–90 d: 9 (14.8%), >90 d: 3 (4.9%).
+Petrov et al. (2020)	Overall mixed-timing cohort (n = 79)	Mean 49 ± 12.2 days (range day 1 to 8 months). By outcome: good 22.7 ± 5.7 d; fair 37.1 ± 9.3 d; poor/THR 69 ± 11.2 d.
+Ankin et al. (2022)	Delayed posterior cohort (n = 23)	Mean 44 ± 11 days (range 21–120 d).
+Dissaneewate et al. (2024)	Delayed subgroup >21 d (n = 31)	Injury-to-admission: 16.7 ± 9.9 days; admission-to-surgery: 11.8 ± 6.3 days (combined injury-to-surgery mean NR directly).
+Note. fx = fractures; pts = patients; PC = posterior column; TV = transverse; PW = posterior wall; THR = total hip replacement; NR = not reported. *Internal source discrepancy in Zhu et al. (2013, p. 2700): raw interval counts sum to 68 patients (31+21+8+2+6 = 68; 52/68 = 76.5% ≤60 d), whereas printed percentages are 47.1%, 30.0%, 11.4%, 2.9%, and 8.6% (reflecting mixed/inconsistent denominators; sum 47.1+30.0 = 77.1% ≤60 d). Median mean delay across the 5 delayed-only cohorts = 44.0 days (IQR 43.0–46.0 d).
+ 
+3.7 Surgical Approaches
+Surgical approach selection varied considerably across eras, institutions, and fracture complexity (Table 7). Importantly, the extended iliofemoral approach (EIFA) is classified consistently as a single extensile approach (never double-counted as a combined approach). Because denominators included overall cohorts (Gupta et al., 2015; Petrov et al., 2020) and subgroup-only reporting (Letournel, 1979), no cross-study pooled totals were calculated. Earlier series relied heavily on EIFA for complex delayed reconstructions—30.3% of evaluated fractures in Johnson et al. (1994)—and Ankin et al. (2022) used EIFA in 26.1% of delayed posterior injuries. In contrast, Gao et al. (2015) used zero EIFA exposures and instead favored simultaneous combined Kocher–Langenbeck plus ilioinguinal (KL+IL) approaches in 78.7% (48/61) of cases, predominantly for associated patterns. Gupta et al. (2015) likewise used no EIFA (8 KL+IL combined exposures in 49 osteosynthesis fractures). In the >21-day subgroup of Dissaneewate et al. (2024; n = 31), single approaches predominated (24/31, 77.4%, including 1 EIFA [3.2%]), with 7 combined anterior–posterior exposures (22.6%).
+Table 7. Overall Surgical Approaches Used in Included Clinical Cohorts (Chronological Order; No Cross-Study Pooling)
+Study (Year)
+[Denominator]	Single
+Total
+n (%)	KL
+n (%)	IL
+n (%)	MS
+n (%)	EIFA
+n (%)	Other Single
+n (%)	Combined
+Total
+n (%)	KL+IL
+n (%)	MS+KL
+n (%)	Ant+Post
+(unspec.)
+n (%)
+Letournel (1979)
+[Subgroup reports only]	NR*	Subgroups*	Subgroups*	0 (0.0)	NR*	Lateral (2 in TV)*	NR*	NR*	0 (0.0)	Used in T-type*
+Johnson et al. (1994)
+[188 eval fx; sum = 195†]	190†	105 (55.9)	26 (13.8)	0 (0.0)	57 (30.3)	Hueter 1 (0.5);
+Ant. IF 1 (0.5)	5 (2.7)	5 (2.7)	0 (0.0)	0 (0.0)
+Zhu et al. (2013)
+[70 hips in 68 pts]	65 (92.9)	54 (77.1)	10 (14.3)	0 (0.0)	0 (0.0)	Iliofemoral 1 (1.4)	5 (7.1)	0 (0.0)	0 (0.0)	5 (7.1)
+Gupta et al. (2015)
+[Overall ORIF: 48 pts / 49 fx‡]	41 (83.7)	20 (40.8)	20 (40.8)	0 (0.0)	0 (0.0)	Triradiate 1 (2.0)	8 (16.3)	8 (16.3)	0 (0.0)	0 (0.0)
+Gao et al. (2015)
+[61 delayed fx]	13 (21.3)	12 (19.7)	1 (1.6)	0 (0.0)	0 (0.0)	0 (0.0)	48 (78.7)	48 (78.7)	0 (0.0)	0 (0.0)
+Petrov et al. (2020)
+[Overall cohort: 79 pts]	78 (98.7)	78 (98.7)§	0 (0.0)	0 (0.0)	0 (0.0)	0 (0.0)	1 (1.3)	0 (0.0)	0 (0.0)	1 (1.3)
+Ankin et al. (2022)
+[23 delayed posterior pts]	23 (100.0)	17 (73.9)	0 (0.0)	0 (0.0)	6 (26.1)	0 (0.0)	0 (0.0)	0 (0.0)	0 (0.0)	0 (0.0)
+Dissaneewate et al. (2024)
+[>21 d subgroup: 31 fx∥]	24 (77.4)	4 (12.9)	15 (48.4)	2 (6.5)	1 (3.2)	Gibson 1 (3.2);
+SHD 1 (3.2)	7 (22.6)	4 (12.9)	3 (9.7)	0 (0.0)
+Note. KL = Kocher–Langenbeck; IL = ilioinguinal; MS = modified Stoppa; EIFA = extended iliofemoral approach (classified as a single extensile approach); SHD = surgical hip dislocation; Ant. IF = anterior iliofemoral; Ant+Post (unspec.) = combined anterior and posterior approach without specifying anterior exposure; NR = not reported. *Letournel (1979) described posterior, ilioinguinal, lateral, and combined approaches within individual fracture groups (e.g., 12 malunited TV: 7 posterior, 3 anterior, 2 lateral; 19 TV+PW: posterior; PW and PC: posterior) without an overall cohort denominator. †In Johnson et al. (1994, p. 24), listed approach counts sum to 195 across 188 evaluated fractures (percentages use 188 as denominator as in the source text). ‡Gupta et al. (2015, p. 95) reported approaches for the overall osteosynthesis group (48 patients; 1 bilateral = 49 fractures; delayed-subgroup approaches not reported separately). Four additional primary THAs were performed via Moore’s approach. §Kocher–Langenbeck modified by Iselin. ∥In Dissaneewate et al. (2024, Table 1), EIFA (n = 1) is grouped under “Combined/Extensile” (8/31, 25.8%); it is displayed here under Single Extensile for consistency across studies.
+ 
+3.8 Surgical Approaches Stratified by Fracture Type
+Only two included cohorts—Zhu et al. (2013) and Gao et al. (2015)—explicitly cross-tabulated surgical approaches by individual Judet–Letournel fracture patterns (Table 8). All other cohorts reported either overall approach frequencies without fracture-specific allocation (Ankin et al., 2022; Dissaneewate et al., 2024; Gupta et al., 2015; Johnson et al., 1994; Petrov et al., 2020) or incomplete narrative subgroup descriptions (Letournel, 1979). Across both cross-tabulated cohorts, posterior wall and posterior column fractures were treated exclusively via Kocher–Langenbeck, whereas anterior wall/column fractures were treated via ilioinguinal exposure. Marked institutional divergence emerged for complex associated fractures: Zhu et al. (2013) managed 95% (19/20) of transverse plus posterior wall fractures and both posterior column plus posterior wall fractures through a single KL approach (using combined exposures in 5/70 hips [7.1%]), whereas Gao et al. (2015) managed 100% of associated fractures (45/45) plus 50% (3/6) of transverse fractures via combined KL+IL exposures.
+Table 8. Surgical Approaches by Judet–Letournel Fracture Type (Strictly Cohorts With Explicit Cross-Tabulation)
+Study (Year) [Denominator]	Fracture Pattern (n)	Approach Used	n (% within pattern)
+Zhu et al. (2013) [70 hips]	Posterior wall (25)	Kocher–Langenbeck (KL)	25 (100.0%)
+	Posterior column (1)	Kocher–Langenbeck (KL)	1 (100.0%)
+	Anterior column (2)	Ilioinguinal (IL)	2 (100.0%)
+	Transverse (9)	KL / IL / Combined (Ant+Post)	4 (44.4%) / 4 (44.4%) / 1 (11.1%)
+	Transverse + PW (20)	KL / Combined (Ant+Post)	19 (95.0%) / 1 (5.0%)
+	PC + PW (2)	Kocher–Langenbeck (KL)	2 (100.0%)
+	T-shaped (4)	KL / Iliofemoral / Combined (Ant+Post)	2 (50.0%) / 1 (25.0%) / 1 (25.0%)
+	Both-column (7)	IL / KL / Combined (Ant+Post)	4 (57.1%) / 1 (14.3%) / 2 (28.6%)
+Gao et al. (2015) [61 fx]	Posterior wall (7)	Kocher–Langenbeck (KL)	7 (100.0%)
+	Posterior column (2)	Kocher–Langenbeck (KL)	2 (100.0%)
+	Anterior wall (1)	Ilioinguinal (IL)	1 (100.0%)
+	Transverse (6)	KL / Combined (KL+IL)	3 (50.0%) / 3 (50.0%)
+	PC + PW (3)	Combined (KL+IL)	3 (100.0%)
+	Transverse + PW (7)	Combined (KL+IL)	7 (100.0%)
+	T-shaped (4)	Combined (KL+IL)	4 (100.0%)
+	Both-column (31)	Combined (KL+IL)	31 (100.0%)
+Note. Verified directly from Zhu et al. (2013, Table 1, p. 2700) and Gao et al. (2015, p. 1867). Note that in Gao et al. (2015), 12 KL = 7 PW + 2 PC + 3 TV; 1 IL = 1 AW; 48 KL+IL = 3 TV + 3 PC+PW + 7 TV+PW + 4 TS + 31 BC. No other included cohort reported fracture-specific approach cross-tabulations.
+ 
+3.9 Complications
+Complications across the eight included clinical cohorts are summarized in Table 9, with population denominators explicitly distinguishing delayed-only cohorts from overall cohorts containing acute or subacute cases. Because follow-up duration, prophylaxis regimens, and diagnostic thresholds varied substantially, study-level medians and IQRs are reported only for comparable constructs: iatrogenic sciatic nerve palsy (5 studies), local surgical site infection (5 studies), heterotopic ossification of any Brooker grade (3 studies), and avascular necrosis / osteonecrosis of the femoral head (6 studies). VTE, post-traumatic osteoarthritis, and additional surgery / conversion to THA are presented study-by-study without cross-study medians.
+Table 9. Postoperative Complications and Secondary Surgery Across Eight Clinical Cohorts (Chronological Order)
+Study (Year)
+[Denominator]	Nerve Palsy
+(Traumatic vs. Iatrogenic)	VTE
+(DVT / PE)	Local Infection	HO
+(Brooker Grade)	OA
+(Post-Traumatic)	AVN / ONFH	Additional Surgery /
+Conversion to THA
+Letournel (1979)
+[Subgroups only; no total N]*	Postop sciatic: 8 cases
+(3 PW, 1 TV, 2 T, 2 TV+PW);
+Gluteal: 2 (1 TV, 1 TV+PW)	NR	NR	NR	~20% overall clinically
+good w/ X-ray OA*	~2/3 of PW group;
+6/12 posterior TV+PW*	1/10 PC required THR
+(overall NR)
+Johnson et al. (1994)
+[207 fx / 188 eval fx]†	Traumatic sciatic: 32 preop.
+Iatrogenic: 20 sciatic (9.6% of
+207; 10.6% of 188) + 5 gluteal
+(total postop 25/207, 12.1%)	4 DVT, 2 PE
+(6/207, 2.9%)†	3 immediate +
+5 delayed
+(8/207, 3.9%)	57/207 (27.5%):
+I: 15, II: 18,
+III: 16, IV: 8†	46/188 (24.5%;
+printed 24%)	26/188 (13.8%)
+[14/24 unreduced
+disloc. = 58%]	46/188 THA (24.5%)†;
+1 arthrodesis (inf.);
+3 HO resections
+Zhu et al. (2013)
+[70 hips in 68 delayed pts]‡	Traumatic sciatic: 14 (20.0%);
+Iatrogenic sciatic: 8 (11.4%)
+(total 22/70, 31.4%)	NR	2/70 (2.9%)
+[1 deep, 1 superf.]	17/70 (24.3%)
+[Brooker IV: 4]	15/70 (21.4%)	11/70 (15.7%)‡
+(abstract: 6 hips)	2/68 THA (2.9%)
+Gupta et al. (2015)
+[Overall N = 52; negl. notes]§	Traumatic sciatic: 5 (9.6%);
+Iatrogenic sciatic: 1 (1.9%)
+(total 6/52, 11.5%)	1 DVT
+(1.9% overall)	6/52 (11.5% overall)
+[5 deep, 1 superf.];
+Grp A: 3/24 (12.5%)	4/52 (7.7% overall;
+Brooker III–IV only)§
+[3 of 4 neglected]	7/52 (13.5%)
+symptomatic OA
+overall	4/52 (7.7% overall;
+all 4 delayed >4 wk)§
+[3/7 post. disloc.]	2/47 osteosynth. THA
+(4.3% of eval; 2/52 = 3.8%)
+[+4 primary THA]
+Gao et al. (2015)
+[61 delayed fx]	Traumatic sciatic: 3 (4.9%);
+Iatrogenic sciatic: 4 (6.6%)
+transient; LFCN: 5 (8.2%)
+(postop 9/61, 14.8%)	1 DVT (1.6%)	1/61 (1.6%)
+delayed iliac crest
+(ISI 399 d)	28/61 (45.9%):
+I: 17, II: 9,
+III: 2, IV: 0	NR
+(fair/poor X-ray
+grade: 7/61, 11.5%)	3/61 (4.9%)
+[none w/ traumatic
+dislocation]	3/61 THA (4.9%)
+[all 3 ONFH cases];
+1 debridement/HWR
+Petrov et al. (2020)
+[Overall N = 79; day 1–8 mo]	NR	NR	NR	NR	36/79 (45.6%)
+severe coxarthrosis	21/79 (26.6%)
+[all w/ neglected
+dislocation]	36/79 THR (45.6%)
+[8 Burch-Schneider cages]
+Ankin et al. (2022)
+[23 delayed posterior pts]∥	Post-traumatic neuropathy:
+1/23 (4.3%; printed 7%)∥;
+Iatrogenic: NR	NR	NR	NR	18/23 (78.3%;
+printed 78%)
+deforming OA	21/23 (91.3%)
+[5/5 head lesion;
+8/9 delayed red.]	19/23 THA (82.6%)∥
+(abstract: 5 patients)
+Dissaneewate et al. (2024)
+[Overall N = 117 unless noted]¶	Postop sciatic: 8/117 (6.8%);
+L5: 1; femoral: 1; LFCN: 5
+(overall 15/117, 12.8%)¶	NR	3/117 (2.6%)
+superficial¶	NR	NR	NR	>21 d: 4/25 THA (16.0%)
+[4/31 treated = 12.9%];
+Overall: 9 THA (7.7%) + 1 rev.
+Across-study median
+(IQR) [n cohorts]	Iatrogenic sciatic:
+6.8% (6.6–9.6%) [n = 5]**	No median
+calculated	2.9% (2.6–3.9%)
+[n = 5]††	Any grade:
+27.5% (25.9–36.7%)
+[n = 3]‡‡	No median
+calculated	14.8% (9.2–23.9%)
+[n = 6]	No median
+calculated
+Note. Das et al. (2020) was excluded from quantitative tables (narrative/technical EIFA report; notes zero VTE fatalities in 69 late fractures). Abbreviations: VTE = venous thromboembolism; DVT = deep vein thrombosis; PE = pulmonary embolism; HO = heterotopic ossification; OA = osteoarthritis; AVN/ONFH = avascular necrosis / osteonecrosis of the femoral head; THA/THR = total hip arthroplasty/replacement; LFCN = lateral femoral cutaneous nerve; HWR = hardware removal; ISI = injury-to-surgery interval; rev. = revision; NR = not reported. *Letournel (1979) reported complications strictly by subgroup without a cohort denominator (e.g., 3/36 PW, 1/12 TV, 2/9 T-type, 2/19 TV+PW sciatic palsies). †Internal discrepancies in Johnson et al. (1994): Abstract (p. 20) states “5 cases of pulmonary embolism,” whereas Results (p. 27) report 4 DVT and 2 PE; Results (p. 27) state both that 13 of 46 OA patients required THR and that 46 of 65 fair/poor patients required THA; HO grades per p. 25 (untreated 13+15+14+7 = 49, diphosphonate 1+2+2+1 = 6, indomethacin 1+1 = 2; totals I:15, II:18, III:16, IV:8 = 57). Results-section counts are tabulated. ‡Internal discrepancy in Zhu et al. (2013): Abstract (p. 2699) states 6 hips with ONFH, whereas Complications text (p. 2701) states 11 patients (15.7%). §Gupta et al. (2015) reported overall N = 52 complication totals; neglected-specific observations noted in text (Group A infection 3/24 = 12.5%; 3/4 HO neglected; all 4 AVN >4 weeks delay). Brooker III–IV only (7.7%) is excluded from the any-grade HO median. ∥Internal discrepancies in Ankin et al. (2022): Abstract (p. 2209) states 5 patients underwent hip arthroplasty, whereas Results (p. 2210, stated twice) report 19 (82.6%) patients; 1/23 neuropathy equals 4.3% (source prints 7%). ¶Dissaneewate et al. (2024, p. 724) reported sciatic palsy, infection, and revision only for the combined N = 117 cohort (1–14, 15–21, and >21 d); THA conversion is reported separately for the >21-day subgroup (4/25 evaluated = 16.0%; p. 726). **Across the 3 strictly delayed-only cohorts reporting iatrogenic sciatic palsy separately (Johnson 9.6%, Zhu 11.4%, Gao 6.6%), median = 9.6% (IQR 8.1–10.5%). ††Using Gupta Group A neglected infection (12.5%) across the 4 non-Dissaneewate cohorts (Johnson, Zhu, Gupta Grp A, Gao), median = 3.4% (IQR 2.6–6.0%). ‡‡Any Brooker grade (Johnson 27.5%, Zhu 24.3%, Gao 45.9%); Gupta reported Brooker III–IV only.
+Sciatic nerve palsy was the most clinically consequential neurological complication. Across the five studies reporting iatrogenic sciatic palsy separately, the median rate was 6.8% (IQR 6.6–9.6%), rising to 9.6% (IQR 8.1–10.5%) across the three strictly delayed-only cohorts (Gao et al., 2015; Johnson et al., 1994; Zhu et al., 2013). Importantly, Johnson et al. (1994) distinguished 32 preoperative (traumatic) sciatic palsies from 20 postoperative (iatrogenic) sciatic palsies (9.6% of 207 fractures; 10.6% of 188 evaluated) plus 5 gluteal palsies (total postoperative nerve injury 25/207, 12.1%). Dissaneewate et al. (2024) documented 8 postoperative sciatic palsies (6.8%), 1 L5 root injury, 1 femoral palsy, and 5 LFCN palsies in the overall 117-patient cohort. VTE was uncommon (1.6%–2.9% in the three reporting cohorts; Gao et al., 2015; Gupta et al., 2015; Johnson et al., 1994), though prophylaxis and screening protocols varied. Surgical site infection showed a median of 2.9% (IQR 2.6–3.9%), with Gupta et al. (2015) reporting the highest rate (11.5% overall; 12.5% in Group A neglected cases and 25% in Group D poor-skin-condition cases). Heterotopic ossification occurred in 27.5% (IQR 25.9–36.7%) of patients across the three cohorts reporting all Brooker grades, peaking at 45.9% in Gao et al. (2015; predominantly Brooker I–II, with no Brooker IV), while Johnson et al. (1994) demonstrated substantial reduction with postoperative indomethacin (2/18) and zero HO with combined indomethacin plus low-dose radiation (0/9). AVN ranged dramatically from 4.9% (Gao et al., 2015) to 91.3% (Ankin et al., 2022), closely reflecting the prevalence of initial hip dislocation and delayed reduction. Secondary conversion to THA ranged from 2.9% (Zhu et al., 2013) to 82.6% (Ankin et al., 2022; Results section, vs. 5 in Abstract), with 16.0% (4/25) in the >21-day subgroup of Dissaneewate et al. (2024) and 45.6% (36/79) in Petrov et al. (2020).
+ 
+3.10 Functional Outcomes and Quality of Reduction
+Functional outcomes and reduction quality are detailed study-by-study in Table 10, distinguishing assessment instruments, imaging modalities (plain radiographs vs. CT), and delayed subgroups from overall cohorts. Summary medians and IQRs for comparable constructs are presented in Tables 11 and 12 (Portrait section following).
+Table 10. Summary of Follow-Up, Functional Outcomes, and Reduction Quality Across Eight Clinical Cohorts (Chronological Order)
+Study (Year)
+[Denominator]	Follow-Up
+(Mean / Range)	Functional Outcome
+Instrument	Excellent / Good
+(or Equivalent)	Fair / Poor
+(or Equivalent)	Reduction Quality
+Method & Timing	Anatomical /
+Acceptable	Imperfect /
+Poor
+Letournel (1979)
+[Subgroups only; no total N]*	Variable
+(up to 10 y in text)	Descriptive clinical &
+radiographic grading	>50% very good clin.+rad.;
+further ~20% clin. very
+good w/ X-ray OA*	NR overall*	Descriptive radiographic
+reduction by subgroup*	PC subgroup (n=10):
+9/10 perfect (90%)*	PC subgroup (n=10):
+1/10 less sat. (10%)*
+Johnson et al. (1994)
+[187 eval pts / 188 fx;
+207 treated fx]†	Mean 6.5 y
+(9 mo – 30 y)	D’Aubigné–Postel
+(0–18 scale)	123/188 (65.4%):
+67 E (35.6%) +
+56 G (29.7%)	65/188 (34.6%):
+16 F (8.5%†) +
+49 P (26.1%)	Postop radiographs
+(perfect reduction)	108/207 (52.2%)
+[108/188 = 57.4%]	NR by category
+(99/207 non-perfect)
+Zhu et al. (2013)
+[68 pts / 70 hips]	Mean 5.8 y
+(5 – 9 y)	Modified Merle
+d’Aubigné–Postel	50/70 (71.4%):
+10 E + 40 G	20/70 (28.6%):
+11 F + 9 P	Matta radiological score
+(final follow-up)‡	49/70 (70.0%):
+9 E + 40 G	21/70 (30.0%):
+12 F + 9 P
+Gupta et al. (2015)
+[Delayed Grp A & C;
+overall N=47 ORIF]§	Grp A: 62.4 mo;
+Grp C: 72.8 mo;
+Overall: 60.3 mo	Harris Hip Score
+(HHS)	Grp A: 12/21 (57.1%);
+Grp C: 6/10 (60.0%);
+A+C: 18/31 (58.1%)§	Grp A: 9/21 (42.9%);
+Grp C: 4/10 (40.0%);
+A+C: 13/31 (41.9%)	Radiographic follow-up
+(Matta principles)	NR by category	NR by category
+Gao et al. (2015)
+[61 delayed fx]	Mean 82 mo
+(24 – 122 mo)	Merle d’Aubigné–Postel	51/61 (83.6%):
+38 E (62.3%) +
+13 G (21.3%)	10/61 (16.4%):
+6 F (9.8%) +
+4 P (6.6%)	Postop Matta criteria
+(plain X-ray + 3D CT)	Anatomical:
+45/61 (73.8%)	16/61 (26.2%):
+13 imp. (21.3%) + 3 P (4.9%)
+Petrov et al. (2020)
+[Overall N = 79;
+day 1 – 8 mo]∥	Long-term
+(individual endpt)	Original 0–9 pt
+questionnaire (non-std.)	Good: 18/79 (22.8%)
+[Good+Fair: 43/79,
+54.4%]	Fair: 25/79 (31.6%);
+Poor/THR: 36/79 (45.6%)	Residual displacement
+(mm; non-Matta)	≤2 mm:
+22/79 (27.8%)	>2 mm:
+57/79 (72.2%)
+Ankin et al. (2022)
+[23 delayed posterior pts]	5 years	HHS & Merle
+d’Aubigné–Postel	Mean HHS: 87±11 (init.),
+77±12 (1 y), 85±10 (5 y)¶;
+PMA: 16.7 / 14.9 / 16.5	Not reported by
+category	Postop Matta scale	Anatomical:
+12/23 (52.2%)	11/23 (47.8%):
+7 imp. (30.4%) + 4 P (17.4%)
+Dissaneewate et al. (2024)
+[>21 d subgroup: 31 fx /
+25 eval ≥1 y]	Mean 3.94 ± 1.84 y
+(overall cohort)	Modified Merle (≥15 vs <15)
++ EQ-5D-5L	16/25 (64.0%)
+[Merle ≥15, no THA]	9/25 (36.0%)
+[Merle <15 or THA]	Postop CT Modified
+Matta (≤3 vs >3 mm)	Acceptable (≤3 mm):
+11/31 (35.5%)	Poor (>3 mm):
+20/31 (64.5%)
+Note. E = excellent; G = good; F = fair; P = poor; imp. = imperfect; fx = fractures; eval = evaluated; pts = patients; PC = posterior column; PMA = Merle d’Aubigné–Postel; init. = initial; NR = not reported. *Letournel (1979) did not report overall cohort N; the posterior column subgroup (n = 10) is shown only as an illustration and is NOT representative of the full series. †Johnson et al. (1994, p. 25) prints “16 fair (18.5%)”, an arithmetic typo for 16/188 = 8.5% (Abstract p. 20 correctly states 9% fair, 26% poor). ‡Zhu et al. (2013, p. 2701) reports Matta radiological grade at final follow-up (not immediate postoperative step/gap reduction). §Gupta et al. (2015, Table 2, p. 97) mean HHS: Group A = 82.1 (SD 11.5), Group C = 79.0 (SD 17.6). Overall osteosynthesis cohort (n = 47 evaluated): 28/47 (59.6%) E/G (11 E, 17 G, 9 F, 10 P). ∥Petrov et al. (2020) used an unvalidated 0–9 questionnaire and mixed-timing cohort; excluded from Table 11 validated-scale median. ¶In Ankin et al. (2022, p. 2210), improvement in mean HHS and PMA from 1 year to 5 years reflects subsequent THA conversion in 19/23 (82.6%) patients.
+ 
+Table 11. Across-Study Median (IQR) Functional Outcomes (Five Cohorts Using Validated Categorical Scales)
+Functional Outcome Category	Included Cohorts (k = 5)	Across-Study Median (IQR)
+Excellent / Good (or equivalent)	Johnson 1994 (65.4%); Zhu 2013 (71.4%); Gupta 2015 A+C (58.1%); Gao 2015 (83.6%); Dissaneewate 2024 >21 d (64.0%)	65.4% (IQR 64.0–71.4%)
+Fair / Poor (or equivalent)	Johnson 1994 (34.6%); Zhu 2013 (28.6%); Gupta 2015 A+C (41.9%); Gao 2015 (16.4%); Dissaneewate 2024 >21 d (36.0%)	34.6% (IQR 28.6–36.0%)
+Note. Calculated as study-level medians without pooling raw patient counts across differing instruments (D’Aubigné–Postel, modified Merle d’Aubigné–Postel, HHS). Petrov et al. (2020; unvalidated questionnaire, mixed timing), Ankin et al. (2022; no categorical percentages), and Letournel (1979; narrative summary) are excluded. Sensitivity check including Petrov et al. (2020) Good (22.8%): median = 64.7% (IQR 59.6–69.9%).
+Table 12. Reduction Quality Grouped Separately by Imaging Modality and Assessment Construct
+Assessment Construct	Included Cohorts	Anatomical / Acceptable
+(Median [IQR] or Single Study)	Imperfect / Poor
+(Median [IQR] or Single Study)
+Postoperative Matta
+radiographs (anatomical)	Johnson 1994 (52.2% of 207);
+Gao 2015 (73.8%); Ankin 2022 (52.2%)	52.2% (IQR 52.2–63.0%)
+[k = 3]*	47.8% (IQR 37.0–47.8%)
+[k = 3]*
+Final follow-up Matta
+radiological score (E/G)	Zhu 2013 (70 hips)	70.0% (single study)	30.0% (single study)
+Postoperative CT
+Modified Matta (≤3 vs >3 mm)	Dissaneewate 2024
+(>21 d subgroup; n = 31)	35.5% (single study)	64.5% (single study)
+Residual displacement
+(≤2 vs >2 mm; non-Matta)	Petrov 2020
+(overall mixed cohort; n = 79)	27.8% (single study)	72.2% (single study)
+Note. Constructs are kept strictly separate because CT detects residual displacement more sensitively than plain radiographs, and follow-up radiological arthritis grading differs from immediate postoperative reduction quality. *If Zhu et al. (2013; 70.0% final follow-up Matta grade) is grouped with the 3 postoperative Matta radiographic studies, the 4-study median is 61.1% (IQR 52.2–71.0%).
+Across the five cohorts using validated categorical functional scales (Dissaneewate et al., 2024; Gao et al., 2015; Gupta et al., 2015; Johnson et al., 1994; Zhu et al., 2013), the study-level median for excellent or good outcomes was 65.4% (IQR 64.0–71.4%; Table 11), ranging from 58.1% in Gupta et al.’s combined neglected subgroups (A+C; 57.1% Group A, 60.0% Group C) to 83.6% in Gao et al. (2015). Using an unvalidated original questionnaire in a mixed-timing cohort, Petrov et al. (2020) reported 22.8% good, 31.6% fair (combined 54.4%), and 45.6% poor outcomes requiring THR. Regarding radiographic reduction quality (Table 12), postoperative Matta anatomical reduction achieved a median of 52.2% (IQR 52.2–63.0%) across three cohorts (Ankin et al., 2022; Gao et al., 2015; Johnson et al., 1994), while Zhu et al. (2013) reported 70.0% excellent/good Matta radiological grades at final follow-up. On postoperative CT—more sensitive to residual articular incongruity than plain radiography—Dissaneewate et al. (2024) documented acceptable reduction (≤3 mm) in only 35.5% (11/31) and poor reduction (>3 mm) in 64.5% (20/31) of patients treated beyond 21 days.
+4. Discussion
+Operative reconstruction of displaced acetabular fractures delayed beyond 3 weeks (21 days) remains one of the most technically demanding undertakings in orthopaedic trauma. Once immature osteoid, dense fibrous scar, and malunited callus bridge fracture planes, indirect reduction maneuvers that rely on mobile fragments become ineffective (Das et al., 2020; Johnson et al., 1994; Letournel, 1979). Successful reconstruction therefore demands meticulous soft-tissue release, thorough clearance of interposed callus, direct identification of primary fracture lines, and selective osteotomy when malunion obscures cortical landmarks (Das et al., 2020; Gao et al., 2015; Zhu et al., 2013).
+Across delayed-only cohorts reporting cohort or subgroup mean intervals, surgery occurred at a median delay of 44.0 days (IQR 43.0–46.0 days), spanning 21 to 399 days (Ankin et al., 2022; Gao et al., 2015; Gupta et al., 2015; Johnson et al., 1994; Zhu et al., 2013). Importantly, outcome deterioration appears to continue inside the delayed window itself. Zhu et al. (2013) identified delay beyond 42 days (6 weeks) as a significant predictor of inferior functional outcomes, reflecting progressive obliteration of primary fracture lines requiring osteotomy. Similarly, Petrov et al. (2020) documented progressively longer mean intervals across good (22.7 ± 5.7 days), fair (37.1 ± 9.3 days), and poor/THR outcome groups (69.0 ± 11.2 days). Reasons for delay remain poorly quantified across most published series, but the verified data from Gao et al. (2015), Zhu et al. (2013), and Dissaneewate et al. (2024) underscore that delays are driven overwhelmingly by life-threatening polytrauma requiring stabilization, inter-hospital transfer barriers (93.5% referred in Dissaneewate et al., 2024), and local soft-tissue compromise (Gupta et al., 2015)—factors largely outside the pelvic surgeon’s control.
+Choosing the optimal surgical exposure in delayed complex fractures remains central to balancing articular visualization against approach-related morbidity. Historically, the extended iliofemoral approach (EIFA) served as the workhorse for delayed associated fractures because a single exposure provides simultaneous direct access to both columns and allows capsulotomy for direct intra-articular verification of reduction (Das et al., 2020; Johnson et al., 1994; Letournel, 1979). Drawing on two decades of experience with late-presenting complex acetabular fractures, Das et al. (2020) strongly advocated EIFA for selected delayed associated and trans-tectal transverse fractures, emphasizing that direct visualization under vision cannot be replicated by dual non-extensile exposures without adding surgical hip dislocation. Das et al. (2020) further detailed three practical technical adaptations specifically suited to weakened, osteopenic late-presenting bone: (1) an “interference method” using a pre-contoured locking plate and bone spreader in push-pull distraction to reduce overriding fragments without crushing them; (2) distraction reduction via an over-contoured locking plate anchored at both ends and gradually straightened toward bone; and (3) “reversal of the reduction sequence” (restoring peri-articular congruity around the femoral head first while accepting peripheral iliac-wing gaps when comminuted fragments are lost during callus debridement), echoing Letournel’s (1979) principle that the acetabular articular surface takes absolute priority over the iliac wing. Conversely, Gao et al. (2015) avoided EIFA entirely, achieving 73.8% anatomical reduction using simultaneous combined Kocher–Langenbeck plus ilioinguinal (KL+IL) approaches in 78.7% (48/61) of cases, highlighting an ongoing shift away from extensile exposures in many modern centers concerned about heterotopic ossification (HO) and abductor morbidity (Griffin et al., 2013).
+Operative burden rises substantially when reconstruction is delayed. Reported mean operative times and estimated blood losses were 4 hours (range 2–9 h) and 1,600 mL (range 400–5,000 mL) in Johnson et al. (1994), 195 minutes (range 90–480 min) with 775 mL mean autologous reinfusion plus 2,116 mL allogeneic transfusion in Zhu et al. (2013), and 248 minutes (range 95–340 min) with 2,160 mL (range 400–5,400 mL) mean blood loss in Gao et al. (2015). In the >21-day stratum of Dissaneewate et al. (2024), mean operative time reached 324 ± 111 minutes, blood loss reached 2,677 ± 1,766 mL, and transfusion averaged 5.9 ± 4.6 units—nearly double the 1–14 day group—with multivariable regression confirming an additional 792 mL blood loss beyond 21 days (p = 0.01).
+Delayed surgery also degrades reduction quality and long-term clinical outcomes relative to acute fixation, where historical series and meta-analysis report approximately 75%–80% good-to-excellent outcomes (Giannoudis et al., 2005; Matta, 1996). Across the three cohorts reporting postoperative Matta radiographic anatomical reduction, the median was 52.2% (IQR 52.2–63.0%; Ankin et al., 2022; Gao et al., 2015; Johnson et al., 1994), consistent with Johnson et al.’s (1994) observation that anatomical reduction yields fewer good-to-excellent clinical outcomes after delay (67% vs. >87% acutely). Crucially, Dissaneewate et al. (2024) demonstrated on standardized postoperative CT that delay >21 days increased the odds of poor reduction (>3 mm) more than fourfold overall (OR 4.09, 95% CI 1.63–10.25, p = 0.003) and nearly sixfold for associated fractures (OR 5.89, 95% CI 1.85–18.78, p = 0.003). Moreover, after adjusting for reduction quality, delay >21 days remained independently associated with poor Modified Merle d’Aubigné–Postel scores (OR 6.31, 95% CI 1.50–26.54, p = 0.012), worse EQ-5D-5L pain (OR 3.55, p = 0.028) and usual-activity domains (OR 4.24, p = 0.018), and inability to sit cross-legged (OR 6.50, p = 0.009), indicating that prolonged delay adversely affects joint health and quality of life through mechanisms beyond articular step-off alone (Dissaneewate et al., 2024).
+Complication profiles further distinguish delayed reconstruction from acute fixation. Iatrogenic sciatic nerve palsy reached a median of 9.6% (IQR 8.1–10.5%) in the three strictly delayed-only cohorts (Gao et al., 2015; Johnson et al., 1994; Zhu et al., 2013), reflecting scarred posterior tissue planes and forceful mobilization (Das et al., 2020; Johnson et al., 1994). HO occurred at a median of 27.5% (IQR 25.9–36.7%) across cohorts reporting all Brooker grades; notably, Das et al. (2020) argued that meticulous muscle-flap protection, adequate exposure length to lower retractor tension, intermittent saline/hydrogen-peroxide irrigation, and indomethacin (75 mg/day) or single-dose 700 cGy radiation mitigate HO even with EIFA, while also reporting zero VTE fatalities across 69 late fractures managed with LMWH prophylaxis. However, randomized and comparative evidence indicates HO rates may not always differ dramatically with indomethacin alone (Griffin et al., 2013). Femoral head AVN demonstrated extreme variability (4.9%–91.3%), driven principally by persistent or late-reduced hip dislocation and femoral head cartilage injury (Ankin et al., 2022; Gupta et al., 2015; Johnson et al., 1994; Letournel, 1979; Petrov et al., 2020). Ankin et al.’s (2022) exceptionally high AVN (91.3%) and THA conversion rate (82.6% in Results vs. 5 in Abstract) reflects a highly selected cohort of delayed posterior wall injuries with 87% initial hip dislocation and 100% femoral head damage, and should not be generalized to all acetabular fracture patterns. Nevertheless, even when delayed reconstruction eventually fails and requires total hip arthroplasty, prior column restoration provides a more anatomical bone bed and facilitates subsequent prosthetic implantation in younger patients (Letournel, 1979; Petrov et al., 2020; Zhu et al., 2013).
+Study Limitations
+Several important limitations warrant caution when interpreting this narrative review. First, definitions of delayed treatment and eligibility boundaries varied across source studies: Johnson et al. (1994) and Ankin et al. (2022) enrolled patients operated from day 21 onward (21–120 days), Petrov et al. (2020) combined acute and delayed patients (day 1 to 8 months), and Gupta et al. (2015) and Dissaneewate et al. (2024) reported several variables (e.g., demographics, overall approaches, or nerve/infection complications) only at the overall cohort level rather than exclusively within delayed subgroups. Second, substantial heterogeneity existed in fracture patterns, outcome instruments (Merle d’Aubigné–Postel, modified Merle, HHS, EQ-5D-5L, and unvalidated questionnaires), reduction assessment modalities (plain radiographs vs. CT), and follow-up duration, precluding formal meta-analysis. Third, multiple internal reporting inconsistencies were identified within original published papers—including discrepant abstract versus Results counts for AVN (Zhu et al., 2013), THA conversion (Ankin et al., 2022), T-shaped fractures, VTE, and THA (Johnson et al., 1994), and incomplete subgroup-only reporting without an overall denominator (Letournel, 1979). Fourth, most included studies were retrospective single-center series from high-volume specialist pelvic units without contemporary control groups, introducing selection bias and limiting generalizability to lower-volume settings. Finally, as a narrative review rather than a systematic review, this study did not execute exhaustive multi-database screening, formal risk-of-bias scoring, or meta-analytic pooling; accordingly, its findings should be interpreted as a structured descriptive synthesis of the available literature.
+Conclusions
+Delayed and neglected acetabular fractures (>21 days post-injury) pose formidable biological and technical challenges, marked by longer operative times, greater blood loss, lower anatomical reduction rates, and higher iatrogenic sciatic nerve palsy and osteonecrosis risks than acute fixation. Nevertheless, in appropriately selected patients without severe arthrosis or femoral head collapse, joint-preserving reconstruction achieves satisfactory functional outcomes in approximately two-thirds of cases (median 65.4%, IQR 64.0–71.4%) while preserving bone stock should delayed arthroplasty later become necessary. Outcomes appear to worsen further beyond 6 weeks and with persistent hip dislocation; therefore, urgent dislocation reduction, early transfer to specialized pelvic reconstruction units, and meticulous surgical planning remain paramount.
+References
+Ankin, M. L., Petryk, T. M., Ladyka, V. A., Radomski, O. A., Barylovych, M. M., Kerechanyn, I. V., & Fedoniuk, L. Y. (2022). Features of the acetabulum posterior wall fractures delayed surgical treatment. Wiadomości Lekarskie, 75(9 Pt 2), 2209–2212. https://doi.org/10.36740/WLek202209205
+Caban, A., Zawadzki, A., Sokolski, B., & Marczynski, W. (2011). Surgical treatment outcome evaluation of hip joint acetabular fracture. Chirurgia Narządów Ruchu i Ortopedia Polska, 76(6), 361–369, 336–344.
+Dailey, S. K., Phillips, C. T., Radley, J. M., & Archdeacon, M. T. (2016). Achieving anatomic acetabular fracture reduction—When is the best time to operate? Journal of Orthopaedic Trauma, 30(8), 426–431. https://doi.org/10.1097/BOT.0000000000000576
+Das, C. P., Acharya, M. R., & Makwana, V. R. (2020). Delayed presentation of complex acetabular fractures: Review of literature on outcome of internal fixations with reference to extended ilio-femoral approach. Journal of Clinical Orthopaedics and Trauma, 11(6), 1082–1089. https://doi.org/10.1016/j.jcot.2020.10.038
+Dissaneewate, K., Khongkanin, T., & Jarayabhand, R. (2024). Delayed fixation of acetabular fractures affects functional outcomes and health-related quality of life, not just quality of reduction. Indian Journal of Orthopaedics, 58(6), 722–731. https://doi.org/10.1007/s43465-024-01163-x
+Gao, Y.-S., Zhou, Z.-B., Tang, M.-J., Yu, X.-W., Chen, S., Zhang, C.-Q., & Sun, Y.-Q. (2015). Late surgery for acetabular fractures in a Chinese level I trauma centre: Surgical experience and outcomes. International Orthopaedics, 39(9), 1865–1871. https://doi.org/10.1007/s00264-015-2932-2
+Giannoudis, P. V., Grotz, M. R. W., Papakostidis, C., & Dinopoulos, H. (2005). Operative treatment of displaced fractures of the acetabulum: A meta-analysis. The Journal of Bone and Joint Surgery. British Volume, 87(1), 2–9.
+Griffin, S. M., Sims, S. H., Karunakar, M. A., Seymour, R., & Haines, N. (2013). Heterotopic ossification rates after acetabular fracture surgery are unchanged without indomethacin prophylaxis. Clinical Orthopaedics and Related Research, 471(9), 2776–2782. https://doi.org/10.1007/s11999-013-2871-4
+Gupta, R. K., Jindal, N., & Pruthi, M. (2015). Acetabular fractures labelled poor surgical choices: Analysis of operative outcome. Journal of Clinical Orthopaedics and Trauma, 6(2), 94–100. https://doi.org/10.1016/j.jcot.2015.03.003
+Johnson, E. E., Matta, J. M., Mast, J. W., & Letournel, E. (1994). Delayed reconstruction of acetabular fractures 21–120 days following injury. Clinical Orthopaedics and Related Research, 305, 20–30.
+Letournel, E. (1979). Surgical repair of acetabular fractures more than three weeks after injury, apart from total hip replacement. International Orthopaedics, 2(4), 305–313. https://doi.org/10.1007/BF00571814
+Matta, J. M. (1996). Fractures of the acetabulum: Accuracy of reduction and clinical results in patients managed operatively within three weeks after the injury. The Journal of Bone and Joint Surgery. American Volume, 78(11), 1632–1645.
+Petrov, A. B., Ruzanov, V. I., & Mashukov, T. S. (2020). Long-term outcomes of surgical treatment of patients with acetabular fractures. Genij Ortopedii, 26(3), 300–305. https://doi.org/10.18019/1028-4427-2020-26-3-300-305
+Veerappa, L. A., Tripathy, S. K., & Sen, R. K. (2015). Management of neglected acetabular fractures. European Journal of Trauma and Emergency Surgery, 41(4), 343–348. https://doi.org/10.1007/s00068-014-0462-z
+Xiang, H., Yang, X., Huang, Z., Xu, W., Chen, Y., Li, T., Huang, H., & Fan, S. (2022). Treatment of delayed acetabular fractures by periacetabular osteotomy through the lateral-rectus approach. Orthopaedic Surgery, 14(12), 3233–3241. https://doi.org/10.1111/os.13509
+Zhu, S., Sun, X., Yang, M., Li, Y., Zhao, C., Wu, H., Cao, Q., Wu, X., & Wang, M. (2013). Long-term outcome of operative management of delayed acetabular fractures. Chinese Medical Journal, 126(14), 2699–2704. https://doi.org/10.3760/cma.j.issn.0366-6999.20130702
